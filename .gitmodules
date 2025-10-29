@@ -163,3 +163,6 @@
 [submodule "generators/radiance"]
 	path = generators/radiance
 	url = https://github.com/ucb-bar/radiance.git
+[submodule "generators/tangle"]
+	path = generators/tangle
+	url = git@github.com:ronitnag04/tangle.git
